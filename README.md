@@ -7,7 +7,7 @@
 
 **Collaborative Whiteboard** is a feature-rich, real-time collaborative whiteboard designed for seamless creative and professional collaboration. Built with modern web technologies, it provides an intuitive platform for teams to draw, sketch, and collaborate together in real-time with sub-second latency.
 
-🌐 **Live Demo:** [Placeholder - Vercel Link Coming Soon]  
+🌐 **Live Demo:** [https://collabwb.vercel.app](https://collabwb.vercel.app)  
 📂 **Repository:** [https://github.com/silentwraith-syed/Whiteboard](https://github.com/silentwraith-syed/Whiteboard)
 
 ---
