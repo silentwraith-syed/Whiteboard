@@ -1,14 +1,19 @@
-# Collaborative Whiteboard
+# Collaborative Whiteboard Platform
 
 [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/)
 [![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 [![Socket.io](https://img.shields.io/badge/Socket.io-010101?&style=for-the-badge&logo=socketdotio&logoColor=white)](https://socket.io/)
 [![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
+[![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/)
+[![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)](https://render.com/)
 
-**Collaborative Whiteboard** is a feature-rich, real-time collaborative whiteboard designed for seamless creative and professional collaboration. Built with modern web technologies, it provides an intuitive platform for teams to draw, sketch, and collaborate together in real-time with sub-second latency.
+## 🏆 Algozenith Hackathon Project
+
+**Collaborative Whiteboard Platform** is a feature-rich, real-time collaborative whiteboard designed for seamless creative and professional collaboration. Built with modern web technologies, it provides an intuitive platform for teams to draw, sketch, and collaborate together in real-time with sub-second latency.
 
 🌐 **Live Demo:** [https://collabwb.vercel.app](https://collabwb.vercel.app)  
-📂 **Repository:** [https://github.com/silentwraith-syed/Whiteboard](https://github.com/silentwraith-syed/Whiteboard)
+📂 **Repository:** [https://github.com/silentwraith-syed/Whiteboard](https://github.com/silentwraith-syed/Whiteboard)  
+👨‍💻 **Developer:** Syed Mehran Ahmed
 
 ---
 
@@ -17,7 +22,7 @@
 • **Developed a full-stack collaborative whiteboard with React, Node.js & Socket.IO**, enabling simultaneous edits with sub-second latency  
 • **Implemented JWT-based authentication with MongoDB persistence**, ensuring secure access control and consistent state recovery  
 • **Optimized RESTful Express APIs with MongoDB indexing** for resource management, achieving a 30% improvement in response times  
-• **Crafted 15+ interactive tools with React Context API & HTML5 Canvas**, adding RoughJS styling, proximity erase, undo/redo, file export  
+• **Crafted 15+ interactive tools with React Context API, Rough.js & HTML5 Canvas**, deployed frontend on Vercel and backend on Render  
 
 ---
 
@@ -174,7 +179,8 @@ Contributions are welcome! Please feel free to submit a Pull Request. For major 
 
 ## 👨‍💻 Author
 
-**Syed Mehran Ahmed**
+**Syed Mehran Ahmed**  
+🏆 **Hackathon:** Algozenith Hackathon  
 - GitHub: [@silentwraith-syed](https://github.com/silentwraith-syed)
 - Repository: [https://github.com/silentwraith-syed/Whiteboard](https://github.com/silentwraith-syed/Whiteboard)
 
